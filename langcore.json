@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nso-duo-live2d",
+  "name": {
+    "zh-CN": "超天酱 & 糖糖（NSO 双形态包）",
+    "en": "KAngel & Ame (NSO Duo Pack)"
+  },
+  "characters": [
+    {
+      "id": "kangel",
+      "pack": "characters/kangel/pack.json"
+    },
+    {
+      "id": "ame",
+      "pack": "characters/ame/pack.json"
+    }
+  ]
+}
